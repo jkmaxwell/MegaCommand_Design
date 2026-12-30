@@ -1,5 +1,7 @@
 # MegaCommand
 
+**Looking for the MegaCMD SMD button caps?** [Download the standard and notched STLs and read the fit notes](Enclosure/MegaCMD/Buttons/README.md). These caps were designed for the SMD 1.0 board dated 08/21. The through-hole build instructions below describe a different board.
+
 ## Description:
 
 The MegaCommand is an open-source MIDI controller that runs the MCL firmware for use with the Elektron Machinedrum.
